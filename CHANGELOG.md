@@ -1,3 +1,14 @@
+## 1.0.0-dev.1 (2026-12-03)
+
+### 🐛 Bug Fixes
+
+* declare null AppTarget for version-agnostic patches ([fa0e5c4](https://github.com/2738720/InstaPrime-Patches/commit/fa0e5c472ee1a98905e0d1aa191d77fa087bf185))
+
+### ✨ New Features
+
+* InstaPrime-only bundle ([4e1c0f0](https://github.com/2738720/InstaPrime-Patches/commit/4e1c0f0b76ada6e28db8e87dfd9c118349da3078))
+* InstaPrime-only patch bundle ([8383ca4](https://github.com/2738720/InstaPrime-Patches/commit/8383ca49b202f8bf6c4465bea0eea499fb28a047))
+
 ## [1.7.0](https://github.com/WaggBR/Wagg13Patch_Morphe/compare/v1.6.0...v1.7.0) (2026-11-20)
 
 ### ✨ New Features
