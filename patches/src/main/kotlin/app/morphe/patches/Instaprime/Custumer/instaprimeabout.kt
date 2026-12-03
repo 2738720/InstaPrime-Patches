@@ -15,15 +15,19 @@ private const val INFO_PREF_NAME = "com.primemods.ui.preferences.base.BaseInfoPr
 private const val BASE_PREF_NAME = "com.primemods.ui.preferences.base.BasePreference"
 
 // ---- textos novos ----
-private const val TG_TITLE = "Mod Crack by Wagg13"
-private const val TG_DESC = "Those who live by deceit cannot demand honesty"
-private const val TG_URL = "https://t.me/wagg13mods"
-private const val CHANGELOG_DESC = "Next time, improve the code obfuscation ;D"
+private const val TG_TITLE = "Mod by Ovi"
+private const val TG_DESC = "Fuck paywalled mods"
+private const val TG_URL = ""
+private const val CHANGELOG_DESC = "Fuck you"
 private const val CLONE_OLD = "Clone)"
 private const val CLONE_NEW = "Clone PREMIUM)"
 
 // ---- entradas "Follow us" a esconder (todas menos tg_channel) ----
-private val HIDDEN_KEYS = listOf("ig_page", "official_site", "wa_channel", "tg_group", "yt_channel")
+private val HIDDEN_KEYS = listOf(
+    "ig_page", "official_site", "wa_channel", "tg_group", "yt_channel",
+    // add the promo keys you find here, e.g.:
+    "rate_app", "donate", "bmc", "promo", "offer",
+)
 
 @Suppress("unused")
 internal val instaPrimeAboutPatch = bytecodePatch {
@@ -41,11 +45,11 @@ internal val instaPrimeAboutPatch = bytecodePatch {
             val prefType = "Landroid/preference/Preference;"
             val staticPublic = AccessFlags.PUBLIC.value or AccessFlags.STATIC.value
 
-            // ------------------------------------------------------------------ w13get(Preference, String): String
-            val w13get = MutableMethod(
+            // ------------------------------------------------------------------ devget(Preference, String): String
+            val devget = MutableMethod(
                 ImmutableMethod(
                     category.type,
-                    "w13get",
+                    "devget",
                     listOf(
                         ImmutableMethodParameter(prefType, null, null),
                         ImmutableMethodParameter("Ljava/lang/String;", null, null),
@@ -73,13 +77,13 @@ internal val instaPrimeAboutPatch = bytecodePatch {
                     """,
                 )
             }
-            category.methods.add(w13get)
+            category.methods.add(devget)
 
-            // ------------------------------------------------------------------ w13set(Preference, String, String): void
-            val w13set = MutableMethod(
+            // ------------------------------------------------------------------ devset(Preference, String, String): void
+            val devset = MutableMethod(
                 ImmutableMethod(
                     category.type,
-                    "w13set",
+                    "devset",
                     listOf(
                         ImmutableMethodParameter(prefType, null, null),
                         ImmutableMethodParameter("Ljava/lang/String;", null, null),
@@ -106,7 +110,7 @@ internal val instaPrimeAboutPatch = bytecodePatch {
                     """,
                 )
             }
-            category.methods.add(w13set)
+            category.methods.add(devset)
 
             // ------------------------------------------------------------------ addPreference
             val hiddenChecks = HIDDEN_KEYS.joinToString("\n") { key ->
@@ -147,14 +151,14 @@ internal val instaPrimeAboutPatch = bytecodePatch {
                         if-eqz v1, :after_clone
                         :do_clone
                         const-string v0, "mSummary"
-                        invoke-static {p1, v0}, $CATEGORY->w13get(${prefType}Ljava/lang/String;)Ljava/lang/String;
+                        invoke-static {p1, v0}, $CATEGORY->devget(${prefType}Ljava/lang/String;)Ljava/lang/String;
                         move-result-object v1
                         if-eqz v1, :after_clone
                         const-string v2, "$CLONE_OLD"
                         const-string v3, "$CLONE_NEW"
                         invoke-virtual {v1, v2, v3}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
                         move-result-object v1
-                        invoke-static {p1, v0, v1}, $CATEGORY->w13set(${prefType}Ljava/lang/String;Ljava/lang/String;)V
+                        invoke-static {p1, v0, v1}, $CATEGORY->devset(${prefType}Ljava/lang/String;Ljava/lang/String;)V
                         :after_clone
                         invoke-virtual {p1}, $prefType->getKey()Ljava/lang/String;
                         move-result-object v0
@@ -167,7 +171,7 @@ internal val instaPrimeAboutPatch = bytecodePatch {
                         if-eqz v1, :not_changelogs
                         const-string v1, "mSummary"
                         const-string v2, "$CHANGELOG_DESC"
-                        invoke-static {p1, v1, v2}, $CATEGORY->w13set(${prefType}Ljava/lang/String;Ljava/lang/String;)V
+                        invoke-static {p1, v1, v2}, $CATEGORY->devset(${prefType}Ljava/lang/String;Ljava/lang/String;)V
                         goto :keep
                         :not_changelogs
 
@@ -177,10 +181,10 @@ internal val instaPrimeAboutPatch = bytecodePatch {
                         if-eqz v1, :keep
                         const-string v1, "mTitle"
                         const-string v2, "$TG_TITLE"
-                        invoke-static {p1, v1, v2}, $CATEGORY->w13set(${prefType}Ljava/lang/String;Ljava/lang/String;)V
+                        invoke-static {p1, v1, v2}, $CATEGORY->devset(${prefType}Ljava/lang/String;Ljava/lang/String;)V
                         const-string v1, "mSummary"
                         const-string v2, "$TG_DESC"
-                        invoke-static {p1, v1, v2}, $CATEGORY->w13set(${prefType}Ljava/lang/String;Ljava/lang/String;)V
+                        invoke-static {p1, v1, v2}, $CATEGORY->devset(${prefType}Ljava/lang/String;Ljava/lang/String;)V
                         new-instance v1, Landroid/content/Intent;
                         const-string v2, "android.intent.action.VIEW"
                         const-string v3, "$TG_URL"
@@ -188,7 +192,7 @@ internal val instaPrimeAboutPatch = bytecodePatch {
                         move-result-object v3
                         invoke-direct {v1, v2, v3}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
                         invoke-virtual {p1, v1}, $prefType->setIntent(Landroid/content/Intent;)V
-                        const-string v1, "wagg13_tg"
+                        const-string v1, "dev_tg"
                         invoke-virtual {p1, v1}, $prefType->setKey(Ljava/lang/String;)V
                         :keep
                         invoke-super {p0, p1}, Landroid/preference/PreferenceCategory;->addPreference($prefType)Z
