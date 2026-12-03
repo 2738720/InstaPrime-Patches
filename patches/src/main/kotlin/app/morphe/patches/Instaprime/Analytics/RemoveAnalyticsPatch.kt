@@ -18,7 +18,7 @@ val instaPrimeRemoveAnalyticsPatch = bytecodePatch(
 ) {
     compatibleWith(
         *PRIME_PACKAGES.map {
-            Compatibility(name = "InstaPrime", packageName = it, targets = emptyList())
+            Compatibility(name = "InstaPrime", packageName = it, targets = listOf(app.morphe.patcher.patch.AppTarget(version = null)))
         }.toTypedArray(),
     )
 
