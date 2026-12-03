@@ -42,3 +42,7 @@ Output: `patches/build/libs/patches-*.mpp`
 
 GPLv3. Forked from [Wagg13Patch_Morphe](https://github.com/WaggBR/Wagg13Patch_Morphe) by WaggBR — see NOTICE.
 Built on [Morphe](https://morphe.software/).
+## Patches
+
+<!-- PATCHES_START -->
+<!-- PATCHES_END -->
