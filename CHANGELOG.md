@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/2738720/InstaPrime-Patches/compare/v1.0.1...v1.1.0) (2026-12-04)
+
+### ✨ New Features
+
+* add InstaPrime Unclone (com.instagram.android) support and label Clone/Unclone ([1d43a35](https://github.com/2738720/InstaPrime-Patches/commit/1d43a357f11bcff92c78308a84ff0e374c48853e))
+
 ## [1.0.1](https://github.com/2738720/InstaPrime-Patches/compare/v1.0.0...v1.0.1) (2026-12-04)
 
 ### 🐛 Bug Fixes
