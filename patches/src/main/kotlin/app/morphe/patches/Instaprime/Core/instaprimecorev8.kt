@@ -301,10 +301,15 @@ val instaPrimeV8CorePatch = resourcePatch(
 ) {
     compatibleWith(
         Compatibility(
-            name = "InstaPrime",
+            name = "InstaPrime Clone",
             packageName = "com.instaprime.android",
             targets = listOf(AppTarget(version = null)),
         ),
+            Compatibility(
+                name = "InstaPrime Unclone",
+                packageName = "com.instagram.android",
+                targets = listOf(AppTarget(version = null)),
+            ),
     )
 
     execute {

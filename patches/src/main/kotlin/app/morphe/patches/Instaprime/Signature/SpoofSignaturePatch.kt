@@ -15,7 +15,7 @@ val instaPrimeSpoofSignaturePatch = bytecodePatch(
 ) {
     compatibleWith(
         *PRIME_PACKAGES.map {
-            Compatibility(name = "InstaPrime", packageName = it, targets = listOf(app.morphe.patcher.patch.AppTarget(version = null)))
+            Compatibility(name = if (it == "com.instaprime.android") "InstaPrime Clone" else "InstaPrime Unclone", packageName = it, targets = listOf(app.morphe.patcher.patch.AppTarget(version = null)))
         }.toTypedArray(),
     )
 
