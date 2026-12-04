@@ -7,12 +7,7 @@ import com.android.tools.smali.dexlib2.AccessFlags
 import com.android.tools.smali.dexlib2.builder.MutableMethodImplementation
 import com.android.tools.smali.dexlib2.immutable.ImmutableMethod
 
-internal val PRIME_PACKAGES = listOf(
-    "com.instaprime.android",
-    "com.instaprime.android.clone",
-    "com.instaprime.android.premium",
-    "com.instaprime.android.mod",
-)
+internal val PRIME_PACKAGES = listOf("com.instaprime.android")
 
 internal fun MutableClass.pick(
     params: List<String>,
