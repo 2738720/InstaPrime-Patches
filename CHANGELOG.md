@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/2738720/InstaPrime-Patches/compare/v1.0.0...v1.0.1) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* remove unused clone, mod, and premium package targets ([b56787d](https://github.com/2738720/InstaPrime-Patches/commit/b56787d63b2b478454a00118fbd751f47ba7f560))
+
 ## 1.0.0 (2026-12-04)
 
 ### 🐛 Bug Fixes

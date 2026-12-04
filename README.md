@@ -45,8 +45,8 @@ Built on [Morphe](https://morphe.software/).
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/2738720/InstaPrime-Patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;29 patches total
-<details>
+> **[v1.0.1](https://github.com/2738720/InstaPrime-Patches/releases/tag/v1.0.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
+<details open>
 <summary>📦 InstaPrime&nbsp;&nbsp;•&nbsp;&nbsp;8 patches</summary>
 <br>
 
@@ -57,54 +57,6 @@ Built on [Morphe](https://morphe.software/).
 | [Enable Premium](#enable-premium) | Enables an unlimited local Premium subscription and removes the forced update. |  |
 | [Force dark mode](#force-dark-mode) | Always reports dark mode as enabled, whatever the stored setting says. |  |
 | [InstaPrime v8 full mod (beta 2)](#instaprime-v8-full-mod-beta-2) | Applies the prebuilt InstaPrime V8 core and customizes the in-app texts. |  |
-| [Save downloads to gallery](#save-downloads-to-gallery) | Points the default download path at DCIM so saved media shows up in the gallery immediately. |  |
-| [Spoof signature](#spoof-signature) | Makes InstaPrime's own signature and licence checks pass on a re-signed build. |  |
-| [Unlock View Blocked Profile](#unlock-view-blocked-profile) | Best effort. Forces local access flags so the blocked-profile viewer opens without the server check. |  |
-
-</details>
-
-<details>
-<summary>📦 InstaPrime&nbsp;&nbsp;•&nbsp;&nbsp;7 patches</summary>
-<br>
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Disable analytics](#disable-analytics) | Stops the bundled tracking SDKs from recording events. |  |
-| [Disable update check](#disable-update-check) | Turns off the update check so no update dialog or forced update is shown. |  |
-| [Enable Premium](#enable-premium) | Enables an unlimited local Premium subscription and removes the forced update. |  |
-| [Force dark mode](#force-dark-mode) | Always reports dark mode as enabled, whatever the stored setting says. |  |
-| [Save downloads to gallery](#save-downloads-to-gallery) | Points the default download path at DCIM so saved media shows up in the gallery immediately. |  |
-| [Spoof signature](#spoof-signature) | Makes InstaPrime's own signature and licence checks pass on a re-signed build. |  |
-| [Unlock View Blocked Profile](#unlock-view-blocked-profile) | Best effort. Forces local access flags so the blocked-profile viewer opens without the server check. |  |
-
-</details>
-
-<details>
-<summary>📦 InstaPrime&nbsp;&nbsp;•&nbsp;&nbsp;7 patches</summary>
-<br>
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Disable analytics](#disable-analytics) | Stops the bundled tracking SDKs from recording events. |  |
-| [Disable update check](#disable-update-check) | Turns off the update check so no update dialog or forced update is shown. |  |
-| [Enable Premium](#enable-premium) | Enables an unlimited local Premium subscription and removes the forced update. |  |
-| [Force dark mode](#force-dark-mode) | Always reports dark mode as enabled, whatever the stored setting says. |  |
-| [Save downloads to gallery](#save-downloads-to-gallery) | Points the default download path at DCIM so saved media shows up in the gallery immediately. |  |
-| [Spoof signature](#spoof-signature) | Makes InstaPrime's own signature and licence checks pass on a re-signed build. |  |
-| [Unlock View Blocked Profile](#unlock-view-blocked-profile) | Best effort. Forces local access flags so the blocked-profile viewer opens without the server check. |  |
-
-</details>
-
-<details>
-<summary>📦 InstaPrime&nbsp;&nbsp;•&nbsp;&nbsp;7 patches</summary>
-<br>
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Disable analytics](#disable-analytics) | Stops the bundled tracking SDKs from recording events. |  |
-| [Disable update check](#disable-update-check) | Turns off the update check so no update dialog or forced update is shown. |  |
-| [Enable Premium](#enable-premium) | Enables an unlimited local Premium subscription and removes the forced update. |  |
-| [Force dark mode](#force-dark-mode) | Always reports dark mode as enabled, whatever the stored setting says. |  |
 | [Save downloads to gallery](#save-downloads-to-gallery) | Points the default download path at DCIM so saved media shows up in the gallery immediately. |  |
 | [Spoof signature](#spoof-signature) | Makes InstaPrime's own signature and licence checks pass on a re-signed build. |  |
 | [Unlock View Blocked Profile](#unlock-view-blocked-profile) | Best effort. Forces local access flags so the blocked-profile viewer opens without the server check. |  |
