@@ -55,7 +55,7 @@ internal val instaPrimeServerBlockMessagePatch = bytecodePatch {
             Compatibility(
                 name = "InstaPrime",
                 packageName = "com.instaprime.android",
-                targets = listOf(AppTarget(version = "435.0.0.37.76")),
+                targets = listOf(AppTarget(version = null)),
             ),
         )
 

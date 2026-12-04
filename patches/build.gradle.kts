@@ -1,13 +1,13 @@
-group = "app.wagg13"
+group = "app.instaprime"
 
 patches {
     about {
-        name = "Wagg13Patch_Morphe"
-        description = "Modding apps i like "
-        source = "git@github.com:WaggBR/Wagg13Patch_Morphe.git"
-        author = "Wagg13"
-        contact = "t.me/wagg13"
-        website = "https://github.com/WaggBR"
+        name = "InstaPrime-Patches"
+        description = "Morphe patches for InstaPrime"
+        source = "git@github.com:2738720/InstaPrime-Patches.git"
+        author = "2738720"
+        contact = "https://github.com/2738720/InstaPrime-Patches/issues"
+        website = "https://github.com/2738720/InstaPrime-Patches"
         license = "GPLv3"
     }
 }

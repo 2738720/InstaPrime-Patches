@@ -303,7 +303,7 @@ val instaPrimeV8CorePatch = resourcePatch(
         Compatibility(
             name = "InstaPrime",
             packageName = "com.instaprime.android",
-            targets = listOf(AppTarget(version = "451.0.0.53.80")),
+            targets = listOf(AppTarget(version = null)),
         ),
     )
 
