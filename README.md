@@ -50,11 +50,6 @@ Built on [Morphe](https://morphe.software/).
 <summary>📦 InstaPrime&nbsp;&nbsp;•&nbsp;&nbsp;8 patches</summary>
 <br>
 
-**🎯 Supported versions:**
-
-| 451.0.0.53.80 |
-| :---: |
-
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Disable analytics](#disable-analytics) | Stops the bundled tracking SDKs from recording events. |  |

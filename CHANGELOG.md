@@ -1,3 +1,15 @@
+## 1.0.0 (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* declare null AppTarget for version-agnostic patches ([fa0e5c4](https://github.com/2738720/InstaPrime-Patches/commit/fa0e5c472ee1a98905e0d1aa191d77fa087bf185))
+
+### ✨ New Features
+
+* InstaPrime-only bundle ([4e1c0f0](https://github.com/2738720/InstaPrime-Patches/commit/4e1c0f0b76ada6e28db8e87dfd9c118349da3078))
+* InstaPrime-only patch bundle ([8383ca4](https://github.com/2738720/InstaPrime-Patches/commit/8383ca49b202f8bf6c4465bea0eea499fb28a047))
+* InstaPrime-Patches initial release ([a2df6ea](https://github.com/2738720/InstaPrime-Patches/commit/a2df6eaa811f027dc647813a989305d428c85dc3))
+
 ## 1.0.0 (2026-12-03)
 
 ### 🐛 Bug Fixes
